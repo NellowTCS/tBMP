@@ -4,10 +4,10 @@ title: "Rotation API"
 description: "Rotate and transform images"
 source: "https://NellowTCS.github.io/tBMP/docs/api/rotation/"
 path: /api/rotation/
-updated: 2026-10-26
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-10-26T18:10:10.751Z"
+  generated_at: "2026-12-03T21:16:10.681Z"
 ---
 ---
 title: "Rotation API"
