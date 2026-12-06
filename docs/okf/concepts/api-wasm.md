@@ -7,7 +7,7 @@ path: /api/wasm/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T08:39:08.884Z"
+  generated_at: "2026-12-06T13:13:44.795Z"
 ---
 ---
 title: "WASM API"
