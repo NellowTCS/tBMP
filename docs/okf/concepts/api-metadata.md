@@ -7,7 +7,7 @@ path: /api/metadata/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:22:56.385Z"
+  generated_at: "2026-12-06T08:39:08.883Z"
 ---
 ---
 title: "Metadata API"
