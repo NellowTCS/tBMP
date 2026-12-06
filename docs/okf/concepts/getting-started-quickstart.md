@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Get tBMP up and running in 5 minutes."
 source: "https://NellowTCS.github.io/tBMP/docs/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:16:10.683Z"
+  generated_at: "2026-12-06T06:22:56.388Z"
 ---
 ---
 title: "Quick Start"

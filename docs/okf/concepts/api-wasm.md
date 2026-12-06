@@ -4,10 +4,10 @@ title: "WASM API"
 description: "WebAssembly JavaScript API for tBMP"
 source: "https://NellowTCS.github.io/tBMP/docs/api/wasm/"
 path: /api/wasm/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:16:10.682Z"
+  generated_at: "2026-12-06T06:22:56.386Z"
 ---
 ---
 title: "WASM API"
