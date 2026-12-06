@@ -7,7 +7,7 @@ path: /guide/versioning/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T13:13:44.799Z"
+  generated_at: "2026-12-06T18:01:21.076Z"
 ---
 ---
 title: "Versioning and Evolution"
