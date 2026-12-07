@@ -7,7 +7,7 @@ path: /guide/pixel-formats/
 updated: 2026-12-07
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-07T23:19:23.172Z"
+  generated_at: "2026-12-07T23:19:44.191Z"
 ---
 ---
 title: "Pixel Formats"
