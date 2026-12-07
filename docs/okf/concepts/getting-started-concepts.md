@@ -4,10 +4,10 @@ title: "Core Concepts"
 description: "How tBMP structures its data and why it works the way it does."
 source: "https://NellowTCS.github.io/tBMP/docs/getting-started/concepts/"
 path: /getting-started/concepts/
-updated: 2026-12-06
+updated: 2026-12-07
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T18:01:21.072Z"
+  generated_at: "2026-12-07T23:19:23.168Z"
 ---
 ---
 title: "Core Concepts"

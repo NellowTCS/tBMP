@@ -4,10 +4,10 @@ title: "Core Types"
 description: "Type definitions, enums, and constants"
 source: "https://NellowTCS.github.io/tBMP/docs/api/types/"
 path: /api/types/
-updated: 2026-12-06
+updated: 2026-12-07
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T18:01:21.071Z"
+  generated_at: "2026-12-07T23:19:23.166Z"
 ---
 ---
 title: "Core Types"

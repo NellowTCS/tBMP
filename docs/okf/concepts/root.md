@@ -4,10 +4,10 @@ title: tBMP
 description: "A tiny bitmap format for compact, efficient image storage and decoding."
 source: "https://NellowTCS.github.io/tBMP/docs/"
 path: /
-updated: 2026-12-06
+updated: 2026-12-07
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T18:01:21.077Z"
+  generated_at: "2026-12-07T23:19:23.173Z"
 ---
 ---
 title: "tBMP"
