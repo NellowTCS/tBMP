@@ -7,7 +7,7 @@ path: /getting-started/concepts/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:26:57.702Z"
+  generated_at: "2026-12-08T07:57:56.396Z"
 ---
 ---
 title: "Core Concepts"
