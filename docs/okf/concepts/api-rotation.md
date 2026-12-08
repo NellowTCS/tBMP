@@ -7,7 +7,7 @@ path: /api/rotation/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:15:37.313Z"
+  generated_at: "2026-12-08T07:26:57.700Z"
 ---
 ---
 title: "Rotation API"
