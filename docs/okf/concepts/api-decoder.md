@@ -7,7 +7,7 @@ path: /api/decoder/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:57:56.393Z"
+  generated_at: "2026-12-08T07:58:23.300Z"
 ---
 ---
 title: "Decoder API"
