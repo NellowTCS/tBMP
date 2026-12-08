@@ -71,7 +71,7 @@ jobs:
 
       - name: Create GitHub release
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != 'true' }}
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           files: tbmp-${{ github.ref_name }}.tar.gz
           generate_release_notes: true
