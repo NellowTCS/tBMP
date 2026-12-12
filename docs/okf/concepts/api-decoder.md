@@ -4,10 +4,10 @@ title: "Decoder API"
 description: "Decode tBMP to RGBA pixels"
 source: "https://NellowTCS.github.io/tBMP/docs/api/decoder/"
 path: /api/decoder/
-updated: 2026-12-08
+updated: 2026-12-12
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:58:23.300Z"
+  generated_at: "2026-12-12T09:53:35.275Z"
 ---
 ---
 title: "Decoder API"

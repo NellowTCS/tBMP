@@ -4,10 +4,10 @@ title: "Pixel Formats"
 description: "Understanding pixel format options in tBMP."
 source: "https://NellowTCS.github.io/tBMP/docs/guide/pixel-formats/"
 path: /guide/pixel-formats/
-updated: 2026-12-08
+updated: 2026-12-12
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:58:23.305Z"
+  generated_at: "2026-12-12T09:53:35.282Z"
 ---
 ---
 title: "Pixel Formats"

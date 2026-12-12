@@ -4,10 +4,10 @@ title: CLI
 description: "Using the tbmp command-line toolkit"
 source: "https://NellowTCS.github.io/tBMP/docs/guide/cli/"
 path: /guide/cli/
-updated: 2026-12-08
+updated: 2026-12-12
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:58:23.303Z"
+  generated_at: "2026-12-12T09:53:35.279Z"
 ---
 ---
 title: "CLI"
