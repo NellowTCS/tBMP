@@ -1,11 +1,11 @@
-okf_version: 0.10.2
+okf_version: 1.0.0
 bundle:
   name: tbmp
   title: tBMP
   description: ""
   url: "https://NellowTCS.github.io/tBMP/docs"
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-12T09:53:35.283Z"
+  generated_at: "2026-12-15T03:45:46.045Z"
   default_type: concept
 stats:
   concepts: 19

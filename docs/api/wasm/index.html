@@ -10,7 +10,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="generator" content="docmd v0.10.2">
+    <meta name="generator" content="docmd v0.10.3">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <script>
@@ -27,21 +27,6 @@
       window.DOCMD_LOCALE = "";
       window.DOCMD_DEFAULT_LOCALE = "";
     </script>
-    <style>
-      html {
-        visibility: hidden;
-      }
-    </style>
-    <title>WASM API - tBMP</title>
-    
-    
-
-    <link id="site-favicon" rel="icon" href="../../assets/images/favicon.ico?v=mxk8m0a9">
-    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxk8m0a9">
-    
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxk8m0a9" id="hljs-light" >
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxk8m0a9" id="hljs-dark" disabled>
-    
     <script>/**
  * --------------------------------------------------------------------
  * docmd : the zero-config documentation engine.
@@ -85,21 +70,28 @@
       theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
 
-    // 2. Apply to Root
+    // 2. Apply to Root immediately (before any stylesheets load — zero FOUC)
     document.documentElement.setAttribute('data-theme', theme);
 
-    // 3. Highlight.js Toggle Strategy
-    var lightLink = document.getElementById('hljs-light');
-    var darkLink = document.getElementById('hljs-dark');
-
-    if (lightLink && darkLink) {
-      if (theme === 'dark') {
-        lightLink.disabled = true;
-        darkLink.disabled = false;
-      } else {
-        lightLink.disabled = false;
-        darkLink.disabled = true;
+    // 3. Highlight.js Toggle Strategy (works both before and after <link id="hljs-*"> is parsed)
+    function syncHljs() {
+      var lightLink = document.getElementById('hljs-light');
+      var darkLink = document.getElementById('hljs-dark');
+      if (lightLink && darkLink) {
+        if (theme === 'dark') {
+          lightLink.disabled = true;
+          darkLink.disabled = false;
+        } else {
+          lightLink.disabled = false;
+          darkLink.disabled = true;
+        }
+        return true;
       }
+      return false;
+    }
+
+    if (!syncHljs()) {
+      document.addEventListener('DOMContentLoaded', syncHljs, { once: true });
     }
 
     document.documentElement.style.visibility = "visible";
@@ -108,6 +100,16 @@
     console.error('Theme init failed', e);
   }
 })();</script>
+    <title>WASM API - tBMP</title>
+    
+    
+
+    <link id="site-favicon" rel="icon" href="../../assets/images/favicon.ico?v=mxo5sjts">
+    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxo5sjts">
+    
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxo5sjts" id="hljs-light" >
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxo5sjts" id="hljs-dark" disabled>
+    
     
 <meta name="description" content="WebAssembly JavaScript API for tBMP">
 <link rel="canonical" href="https://NellowTCS.github.io/tBMP/docs/api/wasm/">
@@ -126,10 +128,9 @@
 
 
 
-<link rel="stylesheet" href="../../assets/css/docmd-theme-sky.css?v=mxk8m0a9" >
-<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxk8m0a9" >
-<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxk8m0a9" >
-<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxk8m0a9" >
+<link rel="stylesheet" href="../../assets/css/docmd-theme-sky.css?v=mxo5sjts">
+<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxo5sjts">
+<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxo5sjts">
 
     
     
@@ -1170,7 +1171,7 @@
                             
                           </li>
                         
-                          <li class="breadcrumb-item active" aria-current=&quot;page&quot;>
+                          <li class="breadcrumb-item active" aria-current="page">
                             
                               <span>WASM</span>
                             
@@ -1588,13 +1589,13 @@ tbmp.<span class="hljs-title function_">_tbmp_reset</span>();
             <div class="page-footer-actions">
               
               
-                <span class="git-last-updated" data-timestamp="1797069200000">
+                <span class="git-last-updated" data-timestamp="1797306323000">
                   <svg class="git-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                   <span class="git-label">Last updated:</span>
-                  <span class="git-time" data-timestamp="1797069200000"></span>
+                  <span class="git-time" data-timestamp="1797306323000"></span>
                   
                   <div class="git-commit-tooltip" role="tooltip">
                     <div class="git-tooltip-title">Recent commits</div>
@@ -1607,10 +1608,10 @@ tbmp.<span class="hljs-title function_">_tbmp_reset</span>();
                             
                           </div>
                           <div class="git-commit-details">
-                            <div class="git-commit-message" title="Update dependency vite to v8.4.2 (#67)">Update dependency vite to v8.4.2 (#67)</div>
+                            <div class="git-commit-message" title="Update dependency @mgks/docmd to v0.10.3 (#68)">Update dependency @mgks/docmd to v0.1...</div>
                             <div class="git-commit-meta">
                               <span class="git-commit-author">renovate[bot]</span>
-                              <span class="git-commit-date" data-timestamp="1797069200000"></span>
+                              <span class="git-commit-date" data-timestamp="1797306323000"></span>
                             </div>
                           </div>
                         </li>
@@ -1663,17 +1664,15 @@ tbmp.<span class="hljs-title function_">_tbmp_reset</span>();
       </div>
       
       
-      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.2","buildTime":"2026-12-12T09:53:34.512Z","buildDate":"2026-12-12","buildYear":"2026","gitCommit":"faf6c78","gitBranch":"main"},"DOCMD_VERSION":"0.10.2","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-12","GIT_COMMIT":"faf6c78","GIT_BRANCH":"main","git":{"commit":"faf6c78","branch":"main"},"site":{"title":"tBMP","base":"/tBMP/docs/"},"page":{"title":"WASM API","slug":"/tBMP/docs/api/wasm/","path":"api/wasm/index.html"},"frontmatter":{"title":"WASM API","description":"WebAssembly JavaScript API for tBMP","_git":{"lastUpdated":"2026-12-12T09:53:20.000Z","lastUpdatedTimestamp":1797069200000,"commits":[{"hash":"faf6c783303c374b34e0753bf283d4c6c87cc626","shortHash":"faf6c78","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-12T09:53:20.000Z","timestamp":1797069200000,"message":"Update dependency vite to v8.4.2 (#67)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
+      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.3","buildTime":"2026-12-15T03:45:45.594Z","buildDate":"2026-12-15","buildYear":"2026","gitCommit":"b8397f6","gitBranch":"main"},"DOCMD_VERSION":"0.10.3","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-15","GIT_COMMIT":"b8397f6","GIT_BRANCH":"main","git":{"commit":"b8397f6","branch":"main"},"site":{"title":"tBMP","base":"/tBMP/docs/"},"page":{"title":"WASM API","slug":"/tBMP/docs/api/wasm/","path":"api/wasm/index.html"},"frontmatter":{"title":"WASM API","description":"WebAssembly JavaScript API for tBMP","_git":{"lastUpdated":"2026-12-15T03:45:23.000Z","lastUpdatedTimestamp":1797306323000,"commits":[{"hash":"b8397f679421be2c8961fd5f6df517c80fefee78","shortHash":"b8397f6","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-15T03:45:23.000Z","timestamp":1797306323000,"message":"Update dependency @mgks/docmd to v0.10.3 (#68)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
       
-      <script src="../../assets/js/docmd-runtime.js?v=mxk8m0a9"></script>
-      <script src="../../assets/js/docmd-main.js?v=mxk8m0a9"></script>
-      
-      <script src="../../assets/js/docmd-git.js?v=mxk8m0a9"></script>
-      <script src="../../assets/js/docmd-image-lightbox.js?v=mxk8m0a9" ></script>
-<script src="../../assets/js/vendor/minisearch.js?v=mxk8m0a9" ></script>
-<script src="../../assets/js/docmd-search.js?v=mxk8m0a9" ></script>
-<script src="../../assets/js/docmd-git.js?v=mxk8m0a9" ></script>
-<script src="../../assets/js/docmd-ai.js?v=mxk8m0a9" ></script>
+      <script src="../../assets/js/docmd-runtime.js?v=mxo5sjts" defer></script>
+      <script src="../../assets/js/docmd-main.js?v=mxo5sjts" defer></script>
+      <script src="../../assets/js/docmd-image-lightbox.js?v=mxo5sjts" defer></script>
+<script src="../../assets/js/vendor/minisearch.js?v=mxo5sjts" defer></script>
+<script src="../../assets/js/docmd-search.js?v=mxo5sjts" defer></script>
+<script src="../../assets/js/docmd-git.js?v=mxo5sjts" defer></script>
+<script src="../../assets/js/docmd-ai.js?v=mxo5sjts" defer></script>
 
   <!-- Search Modal (Injected by @docmd/plugin-search) -->
   <div id="docmd-search-modal" class="docmd-search-modal" style="display: none;" data-show-confidence="false" data-show-filters="true"
