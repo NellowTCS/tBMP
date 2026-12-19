@@ -7,7 +7,7 @@ path: /guide/design-philosophy/
 updated: 2026-12-19
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T00:03:33.524Z"
+  generated_at: "2026-12-19T04:37:38.288Z"
 ---
 ---
 title: "Design Philosophy"
