@@ -4,10 +4,10 @@ title: "Reader API"
 description: "Parse and validate tBMP files"
 source: "https://NellowTCS.github.io/tBMP/docs/api/reader/"
 path: /api/reader/
-updated: 2026-12-19
+updated: 2026-12-23
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T04:37:38.287Z"
+  generated_at: "2026-12-23T22:10:21.384Z"
 ---
 ---
 title: "Reader API"

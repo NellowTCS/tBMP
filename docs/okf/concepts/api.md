@@ -4,10 +4,10 @@ title: "API Reference"
 description: "Complete function reference for the tBMP library."
 source: "https://NellowTCS.github.io/tBMP/docs/api/"
 path: /api/
-updated: 2026-12-19
+updated: 2026-12-23
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T04:37:38.287Z"
+  generated_at: "2026-12-23T22:10:21.384Z"
 ---
 ---
 title: "API Reference"
