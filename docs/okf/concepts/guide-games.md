@@ -4,10 +4,10 @@ title: "tBMP for Games"
 description: "Using tBMP for sprites, tiles, UI, and game asset pipelines."
 source: "https://NellowTCS.github.io/tBMP/docs/guide/games/"
 path: /guide/games/
-updated: 2026-12-24
+updated: 2026-12-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T17:08:34.814Z"
+  generated_at: "2026-12-29T14:44:37.303Z"
 ---
 ---
 title: "tBMP for Games"

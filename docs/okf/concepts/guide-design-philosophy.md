@@ -4,10 +4,10 @@ title: "Design Philosophy"
 description: "Why tBMP exists and the principles that guide its evolution."
 source: "https://NellowTCS.github.io/tBMP/docs/guide/design-philosophy/"
 path: /guide/design-philosophy/
-updated: 2026-12-24
+updated: 2026-12-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T17:08:34.814Z"
+  generated_at: "2026-12-29T14:44:37.303Z"
 ---
 ---
 title: "Design Philosophy"

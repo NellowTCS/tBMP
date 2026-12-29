@@ -4,10 +4,10 @@ title: "Metadata API"
 description: "Handle META sections"
 source: "https://NellowTCS.github.io/tBMP/docs/api/metadata/"
 path: /api/metadata/
-updated: 2026-12-24
+updated: 2026-12-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T17:08:34.813Z"
+  generated_at: "2026-12-29T14:44:37.303Z"
 ---
 ---
 title: "Metadata API"
